@@ -1,0 +1,140 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/dm-sans";
+@import "@fontsource-variable/outfit";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+    --font-heading: 'Outfit Variable', sans-serif;
+    --font-sans: 'DM Sans Variable', sans-serif;
+    /* Harvest Pool brand palette */
+    --color-terracotta: #C94F32;
+    --color-pumpkin: #F28C28;
+    --color-olive: #718B4A;
+    --color-cream: #FFF3E8;
+    --color-ink: #1C1E17;
+    --color-bark: #171B12;
+    --color-sidebar-ring: var(--sidebar-ring);
+    --color-sidebar-border: var(--sidebar-border);
+    --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+    --color-sidebar-accent: var(--sidebar-accent);
+    --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+    --color-sidebar-primary: var(--sidebar-primary);
+    --color-sidebar-foreground: var(--sidebar-foreground);
+    --color-sidebar: var(--sidebar);
+    --color-chart-5: var(--chart-5);
+    --color-chart-4: var(--chart-4);
+    --color-chart-3: var(--chart-3);
+    --color-chart-2: var(--chart-2);
+    --color-chart-1: var(--chart-1);
+    --color-ring: var(--ring);
+    --color-input: var(--input);
+    --color-border: var(--border);
+    --color-destructive: var(--destructive);
+    --color-accent-foreground: var(--accent-foreground);
+    --color-accent: var(--accent);
+    --color-muted-foreground: var(--muted-foreground);
+    --color-muted: var(--muted);
+    --color-secondary-foreground: var(--secondary-foreground);
+    --color-secondary: var(--secondary);
+    --color-primary-foreground: var(--primary-foreground);
+    --color-primary: var(--primary);
+    --color-popover-foreground: var(--popover-foreground);
+    --color-popover: var(--popover);
+    --color-card-foreground: var(--card-foreground);
+    --color-card: var(--card);
+    --color-foreground: var(--foreground);
+    --color-background: var(--background);
+    --radius-sm: calc(var(--radius) * 0.6);
+    --radius-md: calc(var(--radius) * 0.8);
+    --radius-lg: var(--radius);
+    --radius-xl: calc(var(--radius) * 1.4);
+    --radius-2xl: calc(var(--radius) * 1.8);
+    --radius-3xl: calc(var(--radius) * 2.2);
+    --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+    --background: #FAF8F5;
+    --foreground: #1C1E17;
+    --card: #FFFFFF;
+    --card-foreground: #1C1E17;
+    --popover: #FFFFFF;
+    --popover-foreground: #1C1E17;
+    --primary: #C94F32;
+    --primary-foreground: #FFFFFF;
+    --secondary: #718B4A;
+    --secondary-foreground: #FFFFFF;
+    --muted: #F2F0E9;
+    --muted-foreground: #5A6052;
+    --accent: #FFF3E8;
+    --accent-foreground: #913821;
+    --destructive: #D32F2F;
+    --border: #E8E2D9;
+    --input: #E8E2D9;
+    --ring: #C94F32;
+    --chart-1: #C94F32;
+    --chart-2: #718B4A;
+    --chart-3: #F28C28;
+    --chart-4: #B04227;
+    --chart-5: #4D5E37;
+    --radius: 0.75rem;
+    --sidebar: #1C2415;
+    --sidebar-foreground: #F5F8F2;
+    --sidebar-primary: #C94F32;
+    --sidebar-primary-foreground: #FFFFFF;
+    --sidebar-accent: #2F3D24;
+    --sidebar-accent-foreground: #F5F8F2;
+    --sidebar-border: #2B3821;
+    --sidebar-ring: #F28C28;
+}
+
+.dark {
+    --background: #171B12;
+    --foreground: #F5F8F2;
+    --card: #1C2415;
+    --card-foreground: #F5F8F2;
+    --popover: #1C2415;
+    --popover-foreground: #F5F8F2;
+    --primary: #C94F32;
+    --primary-foreground: #FFFFFF;
+    --secondary: #2F3D24;
+    --secondary-foreground: #F5F8F2;
+    --muted: #232d1a;
+    --muted-foreground: #9FB093;
+    --accent: #2F3D24;
+    --accent-foreground: #F5F8F2;
+    --destructive: #E53935;
+    --border: #2B3821;
+    --input: #2B3821;
+    --ring: #F28C28;
+    --chart-1: #C94F32;
+    --chart-2: #718B4A;
+    --chart-3: #F28C28;
+    --chart-4: #B04227;
+    --chart-5: #4D5E37;
+    --sidebar: #1C2415;
+    --sidebar-foreground: #F5F8F2;
+    --sidebar-primary: #C94F32;
+    --sidebar-primary-foreground: #FFFFFF;
+    --sidebar-accent: #2F3D24;
+    --sidebar-accent-foreground: #F5F8F2;
+    --sidebar-border: #2B3821;
+    --sidebar-ring: #F28C28;
+}
+
+@layer base {
+    * {
+        @apply border-border outline-ring/50;
+    }
+
+    body {
+        @apply bg-background text-foreground font-sans;
+    }
+
+    html {
+        @apply font-sans;
+    }
+}

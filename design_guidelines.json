@@ -1,0 +1,225 @@
+{
+    "theme": "light",
+    "archetype": "Organic & Earthy (Professional Agricultural Marketplace)",
+    "colors": {
+        "primary": "#C94F32",
+        "primary_hover": "#B04227",
+        "secondary": "#718B4A",
+        "secondary_hover": "#5C733B",
+        "accent": "#F28C28",
+        "accent_hover": "#D9771E",
+        "background_warm": "#FFF3E8",
+        "background_page": "#FAF8F5",
+        "surfaces": [
+            {
+                "name": "page",
+                "kind": "solid",
+                "bg": "#FAF8F5",
+                "on_bg": "#1C1E17",
+                "on_bg_muted": "#5A6052"
+            },
+            {
+                "name": "card_white",
+                "kind": "solid",
+                "bg": "#FFFFFF",
+                "on_bg": "#1C1E17",
+                "on_bg_muted": "#5A6052",
+                "roles": {
+                    "border": "#E8E2D9",
+                    "link": "#C94F32",
+                    "success": "#2D7D46",
+                    "warning": "#C76A10",
+                    "error": "#D32F2F"
+                }
+            },
+            {
+                "name": "warm_cream_panel",
+                "kind": "solid",
+                "bg": "#FFF3E8",
+                "on_bg": "#1C1E17",
+                "on_bg_muted": "#6E5B4B",
+                "roles": {
+                    "badge_bg": "#FCE5D0",
+                    "badge_text": "#913821"
+                }
+            },
+            {
+                "name": "olive_tint_panel",
+                "kind": "solid",
+                "bg": "#F2F6ED",
+                "on_bg": "#213012",
+                "on_bg_muted": "#4D5E37",
+                "roles": {
+                    "highlight": "#718B4A"
+                }
+            },
+            {
+                "name": "navbar_header",
+                "kind": "solid",
+                "bg": "#FFFFFF",
+                "on_bg": "#1C1E17",
+                "on_bg_muted": "#5A6052",
+                "roles": {
+                    "border": "#EDE6DC",
+                    "active_indicator": "#C94F32"
+                }
+            },
+            {
+                "name": "dashboard_sidebar",
+                "kind": "solid",
+                "bg": "#1C2415",
+                "on_bg": "#F5F8F2",
+                "on_bg_muted": "#9FB093",
+                "roles": {
+                    "active_bg": "#2F3D24",
+                    "active_indicator": "#F28C28"
+                }
+            },
+            {
+                "name": "hero_banner",
+                "kind": "image",
+                "contrast_against": "#1B1713",
+                "guarantee": "scrim: linear-gradient(135deg, rgba(28,23,19,0.82) 0%, rgba(45,35,28,0.65) 100%)",
+                "on_bg": "#FFFFFF",
+                "on_bg_muted": "#E5DEC9",
+                "roles": {
+                    "accent_badge": "#F28C28",
+                    "link": "#FFB26B"
+                }
+            },
+            {
+                "name": "footer_dark",
+                "kind": "solid",
+                "bg": "#171B12",
+                "on_bg": "#F7FAF4",
+                "on_bg_muted": "#A2B097",
+                "roles": {
+                    "link": "#F28C28"
+                }
+            }
+        ],
+        "accent_primary": "#C94F32",
+        "on_accent": "#FFFFFF",
+        "accent_secondary": "#718B4A",
+        "on_accent_secondary": "#FFFFFF",
+        "accent_highlight": "#F28C28",
+        "on_accent_highlight": "#FFFFFF"
+    },
+    "typography": {
+        "font_family_heading": "Outfit, sans-serif",
+        "font_family_body": "DM Sans, sans-serif",
+        "scale_px": {
+            "display": 56,
+            "h1": 42,
+            "h2": 32,
+            "h3": 22,
+            "body": 16,
+            "caption": 14
+        },
+        "letter_spacing": {
+            "heading": "tracking-tight",
+            "eyebrow": "tracking-wider uppercase text-xs font-semibold",
+            "body": "tracking-normal"
+        }
+    },
+    "entry_surfaces": {
+        "/": "split hero — agri brand value proposition + bulk pool statistics left, live aggregated crop orders preview card right",
+        "/login": "split auth — earthy agrarian illustration showcase left with platform highlights, clean OTP/password login form right",
+        "/signup": "split auth — farmer & buyer onboarding benefits panel left, role-selection & registration form right",
+        "/verify-otp": "centered secure card on warm cream background with 6-digit OTP input boxes, timer, and resend trigger",
+        "/admin-login": "minimalist dark obsidian shield card with passcode key entry and authorization disclaimer"
+    },
+    "layout_and_grids": {
+        "navbar": "Fixed z-50 top-0 w-full bg-white/95 backdrop-blur-md border-b border-[#EDE6DC] h-18 px-6 lg:px-12 flex items-center justify-between",
+        "language_selector": "Prominent language dropdown in navbar supporting English, Kannada (ಕನ್ನಡ), Hindi (हिन्दी), Tamil (தமிழ்), Telugu (తెలుగు), Malayalam (മലയാളം) with locale storage and quick switch",
+        "sidebar_dashboards": "Fixed left sidebar w-64 bg-[#1C2415] text-[#F5F8F2] flex flex-col justify-between py-6 px-4 border-r border-[#2B3821] h-screen sticky top-0",
+        "bento_dashboard_grid": "Base grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 p-6 lg:p-8 max-w-7xl mx-auto",
+        "farmer_dashboard_layout": "Header status banner -> 4 key KPI metric widgets (Active Pools, Contributed Kg, Pending Approval, Earnings in INR) -> Tabs for [Available Bulk Demands, My Contributions & AI Quality Logs, Payouts] -> Detailed modal for Order Contribution + Crop Photo Upload + Instant AI Visual Assessment",
+        "buyer_dashboard_layout": "Header with 'Create Bulk Order' Primary CTA -> 4 KPI cards (Total Orders Posted, Quantity Aggregated %, Active Suppliers, Escrow Funded) -> Aggregation Progress Bars -> Contributions Verification Queue (Photos + AI Grade Badge + Accept/Reject Action) -> Orders Table",
+        "admin_dashboard_layout": "Admin Sidebar navigation (Overview, Farmers, Buyers, Crop Demands, Contributions, Escrow & Payments, Notifications, System Passcode) -> Metric Cards -> Interactive Data Tables with Status Filters, Search, and Action Modals"
+    },
+    "currency_and_localization": {
+        "currency_symbol": "₹",
+        "currency_code": "INR",
+        "format": "₹XX,XXX / Quintal or ₹XX / kg",
+        "supported_languages": [
+            {
+                "code": "en",
+                "label": "English",
+                "native": "English"
+            },
+            {
+                "code": "kn",
+                "label": "Kannada",
+                "native": "ಕನ್ನಡ"
+            },
+            {
+                "code": "hi",
+                "label": "Hindi",
+                "native": "हिन्दी"
+            },
+            {
+                "code": "ta",
+                "label": "Tamil",
+                "native": "தமிழ்"
+            },
+            {
+                "code": "te",
+                "label": "Telugu",
+                "native": "తెలుగు"
+            },
+            {
+                "code": "ml",
+                "label": "Malayalam",
+                "native": "മലയാളം"
+            }
+        ]
+    },
+    "visual_enhancers": {
+        "cards": "bg-white rounded-2xl border border-[#E8E2D9] shadow-[0_2px_12px_rgba(28,30,23,0.04)] hover:shadow-[0_8px_24px_rgba(201,79,50,0.08)] hover:border-[#C94F32]/40 transition-all duration-300",
+        "progress_bars": "bg-[#EFE9DF] h-3 rounded-full overflow-hidden relative with dual-tone fill (Olive #718B4A for approved, Orange #F28C28 for pledged)",
+        "quality_ai_badge": "px-3 py-1 rounded-full text-xs font-semibold inline-flex items-center gap-1.5 border (Grade A: bg-emerald-50 text-emerald-800 border-emerald-200, Grade B: bg-amber-50 text-amber-800 border-amber-200, Grade C: bg-orange-50 text-orange-800 border-orange-200)",
+        "stat_card": "p-6 rounded-2xl bg-white border border-[#E8E2D9] flex flex-col justify-between hover:-translate-y-1 transition-transform"
+    },
+    "image_urls": {
+        "hero_farmer_rice": {
+            "url": "https://images.unsplash.com/photo-1530507629858-e4977d30e9e0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzd8MHwxfHNlYXJjaHwyfHxmYXJtZXIlMjBoYXJ2ZXN0aW5nJTIwY3JvcHN8ZW58MHx8fHwxNzk2Njk1NjY4fDA&ixlib=rb-4.1.0&q=85",
+            "category": "Hero / Agriculture Background",
+            "description": "Indian farmer harvesting lush green rice crop in agricultural fields"
+        },
+        "produce_assortment": {
+            "url": "https://images.unsplash.com/photo-1542838132-92c53300491e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDF8MHwxfHNlYXJjaHw0fHxmcmVzaCUyMGFncmljdWx0dXJhbCUyMHByb2R1Y2V8ZW58MHx8fHwxNzk2Njk1NjY4fDA&ixlib=rb-4.1.0&q=85",
+            "category": "Marketplace Vegetables & Produce Showcase",
+            "description": "Rich colorful farm produce and vegetables for bulk order aggregation"
+        },
+        "harvest_wheat_combine": {
+            "url": "https://images.unsplash.com/photo-1635174815612-fd9636f70146?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzd8MHwxfHNlYXJjaHw0fHxmYXJtZXIlMjBoYXJ2ZXN0aW5nJTIwY3JvcHN8ZW58MHx8fHwxNzk2Njk1NjY4fDA&ixlib=rb-4.1.0&q=85",
+            "category": "Logistics & High Capacity Harvesting",
+            "description": "Large scale grain harvest in golden agricultural field"
+        },
+        "fresh_crop_vegetables": {
+            "url": "https://images.unsplash.com/photo-1579113800032-c38bd7635818?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDF8MHwxfHNlYXJjaHwxfHxmcmVzaCUyMGFncmljdWx0dXJhbCUyMHByb2R1Y2V8ZW58MHx8fHwxNzk2Njk1NjY4fDA&ixlib=rb-4.1.0&q=85",
+            "category": "AI Crop Assessment Demo Images",
+            "description": "Fresh garden harvest with carrots, potatoes, and peppers"
+        }
+    },
+    "motion_and_interactions": {
+        "page_transitions": "Subtle fade-in and slide-up: initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.3 }}",
+        "interactive_cards": "Hover scale 1.015 with border glow and subtle shadow expansion",
+        "ai_assessment_simulation": "When farmer uploads or selects sample crop image, trigger animated scanning HUD effect (pulsing radar line across image) for 1.2s before revealing AI Quality Score, Grade badge, moisture estimate, and suggested pricing approval match",
+        "toast_feedback": "Sonner toasts on bottom-right for order creation, contribution pledge, AI grade generation, and status updates"
+    },
+    "accessibility": {
+        "contrast_standard": "All text tokens meet APCA and WCAG AA 4.5:1 minimum against their respective background surfaces",
+        "form_controls": "All inputs, selects, and textareas must have associated labels and clear high-contrast focus rings (focus:ring-2 focus:ring-[#C94F32])",
+        "data_test_ids": "Mandatory kebab-case testids on all interactive buttons, inputs, tabs, order cards, and status tags (e.g. data-testid='language-select', data-testid='farmer-contribute-button', data-testid='ai-assessment-trigger')"
+    },
+    "instructions_to_main_agent": [
+        "Retain the designated agricultural palette: Terracotta #C94F32 as primary CTA/brand anchor, Warm Cream #FFF3E8 for soft section accents, Olive #718B4A for growth/confirmation/badges, Tangerine Orange #F28C28 for pending status/highlights, and Crisp White with #1C1E17 text for pristine data readability.",
+        "Implement real multi-role authentication experience with Farmer, Buyer, and Admin views, plus a dedicated Admin Passcode entrance modal/route.",
+        "Provide language switcher in the navbar that actively updates UI labels across English, Kannada, Hindi, Tamil, Telugu, and Malayalam.",
+        "For the AI visual crop assessment feature in the Farmer Contribution flow, allow uploading an image (or picking one of the pre-loaded sample crop photos) and render a simulated AI scan analyzer that scores Quality (Grade A/B/C, Moisture %, Defect %, Color Uniformity) and validates acceptance criteria against buyer requirements.",
+        "Ensure dashboards are richly styled with Recharts aggregated progress charts, filterable tables, quick actions, and status badges. Avoid plain unstyled HTML tables.",
+        "Include sample seed data for realistic Indian bulk orders: Sona Masoori Rice (50,000 kg), Byadgi Chilli (15,000 kg), Alphonso Mangoes (8,000 kg), Malabar Black Pepper (5,000 kg), Nashik Red Onions (40,000 kg), and Organic Turmeric (10,000 kg)."
+    ]
+}
