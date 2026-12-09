@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # farm-ts
 
 Minimal split backend/frontend starter: **FastAPI + MongoDB** behind a
@@ -194,3 +195,6 @@ local-run instructions above.
   Vite HMR for the frontend); no rebuild step needed for normal iteration. A
   restart is still needed after changing `.env`, `requirements.txt`, or
   `vite.config.ts`.
+=======
+# Harvest-Pool
+>>>>>>> 1ed2a46ac5bac59c77dd121f1f9b789603b90fc7
